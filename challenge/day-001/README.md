@@ -17,3 +17,28 @@ the single most reused trick on LeetCode: trading memory for speed with a hash m
 <details><summary>Hint 2</summary>For each number x, you need to know whether `target - x` was already seen, and where.</details>
 
 Goal: O(n) time. Save your solution as `solution.<ext>` in this folder.
+
+## Your solution vs optimal
+
+| | Approach | Time | Space |
+|---|---|---|---|
+| **Your solution** | Nested loops: for each number, scan the rest for `target - x` | O(n²) | O(1) |
+| **Optimal** | One pass with a hash map of `value → index` | O(n) | O(n) |
+
+The optimal version trades memory for speed: instead of re-scanning the array to find
+the complement, it remembers every number it has seen in a dict, so each lookup is O(1).
+
+### Optimal solution (Python)
+```python
+class Solution(object):
+    def twoSum(self, nums, target):
+        seen = {}  # value -> index
+        for i, num in enumerate(nums):
+            complement = target - num
+            if complement in seen:
+                return [seen[complement], i]
+            seen[num] = i
+```
+
+Note: check for the complement **before** adding the current number, so the same
+element is never used twice (e.g. `nums = [3, 2, 4], target = 6`).
