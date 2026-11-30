@@ -1,1 +1,29 @@
-this is a 101 days challenge, solve leetcode problems for 101 days continuously 
+# 101 Days of LeetCode
+
+A 101-day challenge: solve one LeetCode problem every day, without a break.
+
+Started: 2026-11-28
+
+## Progress
+
+| Day | Date | Problem | Difficulty | Topic | Status |
+|-----|------|---------|------------|-------|--------|
+| 1 | 2026-11-28 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays, Hash Map | Solved (brute force O(n²)); O(n) hash map pending |
+| 2 | 2026-11-29 | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays, Hash Set | Solved (hash set, O(n)) |
+| 3 | 2026-11-30 | [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hashing, Strings | Solved (sorted key + list lookup, O(n²·k) worst); optimal uses a dict, O(n·k log k) |
+
+## Roadmap (rough, adapts to progress)
+
+- Days 3-15: Arrays & hashing, prefix sums (Medium) - e.g. Group Anagrams, Top K Frequent Elements, Product of Array Except Self, Longest Consecutive Sequence, Subarray Sum Equals K
+- Days 16-30: Two pointers, sliding window, stack (Medium)
+- Days 31-45: Binary search, linked lists (Medium)
+- Days 46-65: Trees, BFS/DFS, recursion (Medium)
+- Days 66-80: Heaps, backtracking, graphs (Medium, occasional easier Hard)
+- Days 81-101: Dynamic programming, greedy, mixed review (Medium -> some Hard)
+
+## Layout
+
+Each day lives in its own folder under [challenge/](challenge/):
+
+- `challenge/day-XXX/README.md` - the problem, why it was picked, hints, and a comparison with the optimal solution
+- `challenge/day-XXX/solution.py` - my solution
