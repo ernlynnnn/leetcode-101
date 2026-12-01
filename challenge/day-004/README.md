@@ -30,3 +30,61 @@ That introduces two ideas you'll reuse all the way to Day 101: heaps and bucket 
 
 Goal: O(n) with bucket sort (or O(n log k) with a heap).
 Save your solution as `solution.py` in this folder.
+
+## Your solution vs optimal
+
+n = length of `nums`, m = number of distinct values (m ≤ n).
+
+| | Approach | Time | Space |
+|---|---|---|---|
+| **Your solution** | Count with a dict, sort the `(num, count)` pairs by count, take the first `k` | O(n + m log m) → **O(n log n)** worst case | O(n) |
+| **Optimal** | Count with a dict, then **bucket sort** by count: `buckets[c]` = numbers seen exactly `c` times, walk from the top | **O(n)** | O(n) |
+| Alternative | Count, then keep a **min-heap of size k** (`heapq.nlargest`) | O(n log k) | O(n) |
+
+Your solution is correct and accepted, and this time you used a dict for the
+counting, which was the Day 3 lesson. All the extra time comes from the sort. You
+sort all m distinct numbers, but you only need the top k. That's why the follow-up
+asks for better than O(n log n).
+
+The bucket-sort trick works because a count can never be bigger than n. So instead
+of comparing counts against each other, you use the count as a list index. That
+"the value is small and bounded, so index by it" idea comes up a lot.
+
+Small tidy-ups: `range(0, k)` can just be `range(k)`, and the last loop could be a
+slice: `[num for num, count in pairs[:k]]`.
+
+### Optimal solution (Python)
+```python
+class Solution(object):
+    def topKFrequent(self, nums, k):
+        counts = {}
+        for num in nums:
+            counts[num] = counts.get(num, 0) + 1     # .get(num, 0): 0 if num isn't a key yet
+
+        # buckets[c] holds every number that appears exactly c times (c is at most len(nums))
+        buckets = [[] for _ in range(len(nums) + 1)]
+        for num, c in counts.items():
+            buckets[c].append(num)
+
+        result = []
+        for c in range(len(buckets) - 1, 0, -1):     # highest count first
+            for num in buckets[c]:
+                result.append(num)
+                if len(result) == k:
+                    return result
+```
+
+### Heap version (worth knowing, comes back on Days 66+)
+```python
+import heapq
+from collections import Counter
+
+class Solution(object):
+    def topKFrequent(self, nums, k):
+        counts = Counter(nums)                         # same as your counting loop, built in
+        return heapq.nlargest(k, counts, key=counts.get)
+```
+
+**Takeaway:** sorting everything to get the top k is usually more work than you
+need. If the values are bounded, use buckets (O(n)). Otherwise, use a heap of
+size k (O(n log k)).
