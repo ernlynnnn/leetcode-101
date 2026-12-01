@@ -11,6 +11,7 @@ Started: 2026-11-28
 | 1 | 2026-11-28 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays, Hash Map | Solved (brute force O(n²)); O(n) hash map pending |
 | 2 | 2026-11-29 | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays, Hash Set | Solved (hash set, O(n)) |
 | 3 | 2026-11-30 | [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hashing, Strings | Solved (sorted key + list lookup, O(n²·k) worst); optimal uses a dict, O(n·k log k) |
+| 4 | 2026-12-01 | [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Hashing, Bucket Sort / Heap | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 
