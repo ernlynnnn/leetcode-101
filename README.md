@@ -12,7 +12,7 @@ Started: 2026-11-28
 | 2 | 2026-11-29 | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays, Hash Set | Solved (hash set, O(n)) |
 | 3 | 2026-11-30 | [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hashing, Strings | Solved (sorted key + list lookup, O(n²·k) worst); optimal uses a dict, O(n·k log k) |
 | 4 | 2026-12-01 | [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Hashing, Bucket Sort / Heap | Solved (dict count + sort, O(n log n)); optimal bucket sort O(n) |
-| 5 | 2026-12-02 | [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Arrays, Prefix/Suffix Products | Assigned |
+| 5 | 2026-12-02 | [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Arrays, Prefix/Suffix Products | Solved (slice + multiply for each i, O(n²), likely TLE on large input); optimal prefix/suffix O(n), O(1) extra |
 
 ## Roadmap (rough, adapts to progress)
 
