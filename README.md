@@ -13,7 +13,7 @@ Started: 2026-11-28
 | 3 | 2026-11-30 | [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hashing, Strings | Solved (sorted key + list lookup, O(n²·k) worst); optimal uses a dict, O(n·k log k) |
 | 4 | 2026-12-01 | [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Hashing, Bucket Sort / Heap | Solved (dict count + sort, O(n log n)); optimal bucket sort O(n) |
 | 5 | 2026-12-02 | [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Arrays, Prefix/Suffix Products | Solved (slice + multiply for each i, O(n²), likely TLE on large input); optimal prefix/suffix O(n), O(1) extra |
-| 6 | 2026-12-03 | [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Prefix Sums, Hash Map | Assigned |
+| 6 | 2026-12-03 | [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Prefix Sums, Hash Map | Solved (brute force running sum, O(n²), likely TLE on large input); optimal prefix sum + dict O(n) |
 
 ## Roadmap (rough, adapts to progress)
 

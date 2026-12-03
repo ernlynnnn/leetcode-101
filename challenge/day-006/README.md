@@ -31,3 +31,62 @@ not work here. Don't go down that path.
 
 Goal: O(n) time, O(n) space, using one pass with a running sum and a dict.
 Save your solution as `solution.py` in this folder.
+
+## Your solution vs optimal
+
+n = length of `nums`.
+
+| | Approach | Time | Space |
+|---|---|---|---|
+| **Your solution** | For every start `i`, walk the end `j` forward with a running `total`, count each time it hits `k` | **O(n²)** | **O(1)** |
+| **Optimal** | One pass with a running prefix sum and a dict that counts how often each prefix sum has appeared | **O(n)** | O(n) (the dict) |
+
+Your brute force is correct. It matches the optimal answer on 2,000 random tests,
+including negative numbers and `k = 0`. It keeps a running `total` instead of calling
+`sum()` again, so you avoided the Day 5 trap, and starting `j` at `i` covers
+single-element subarrays.
+
+The problem is speed. With n = 2·10⁴ it's about 200 million steps. Locally that
+took ~8 s against ~0.004 s for the optimal, so expect **Time Limit Exceeded** on
+LeetCode's large tests.
+
+### Optimal solution (Python)
+```python
+class Solution(object):
+    def subarraySum(self, nums, k):
+        seen = {0: 1}      # prefix sum -> how many times seen; 0 covers subarrays starting at index 0
+        running = 0
+        count = 0
+
+        for x in nums:
+            running += x
+            count += seen.get(running - k, 0)          # earlier prefixes that leave exactly k
+            seen[running] = seen.get(running, 0) + 1   # record AFTER the lookup
+
+        return count
+```
+
+**Why it works.** Let `running` be the sum of everything up to the current index `j`.
+The sum of a subarray `nums[i+1..j]` is `prefix[j] - prefix[i]`. Setting that equal to `k`
+gives `prefix[i] = running - k`. So at each `j`, the number of subarrays ending at `j` is
+"how many earlier prefix sums equal `running - k`", and the dict answers that in O(1).
+
+Trace with `nums = [1, 2, 3], k = 3`:
+
+| x | running | looking for `running - k` | found | count | seen after |
+|---|---|---|---|---|---|
+| — | 0 | — | — | 0 | `{0:1}` |
+| 1 | 1 | -2 | 0 | 0 | `{0:1, 1:1}` |
+| 2 | 3 | 0 | 1 (`[1,2]`) | 1 | `{0:1, 1:1, 3:1}` |
+| 3 | 6 | 3 | 1 (`[3]`) | 2 | `{…, 6:1}` |
+
+Two details:
+- **`{0: 1}` to start.** This is the "empty prefix" before index 0. Without it, a subarray
+  that starts at index 0 (like `[1,2]` above) has nothing to subtract and is missed.
+- **Look up before you record.** If you record first, then with `k = 0` the current
+  position matches itself and every index adds a fake "empty subarray".
+
+**Takeaway:** "count subarrays with sum = k" becomes "count earlier prefix sums equal to
+`running - k`". That's the prefix sum idea plus a hash map, the same lookup trick as Two Sum
+(Day 1) applied to running totals. You'll see this pattern again in Subarray Sums Divisible
+by K, Contiguous Array, and Path Sum III.
