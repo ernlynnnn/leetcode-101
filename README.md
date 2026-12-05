@@ -15,6 +15,7 @@ Started: 2026-11-28
 | 5 | 2026-12-02 | [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Arrays, Prefix/Suffix Products | Solved (slice + multiply for each i, O(n²), likely TLE on large input); optimal prefix/suffix O(n), O(1) extra |
 | 6 | 2026-12-03 | [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Prefix Sums, Hash Map | Solved (brute force running sum, O(n²), likely TLE on large input); optimal prefix sum + dict O(n) |
 | 7 | 2026-12-04 | [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Hash Set | In progress (sort-based draft committed, not yet passing) |
+| 8 | 2026-12-05 | [36. Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | Hashing, Matrix | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 
