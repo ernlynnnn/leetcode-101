@@ -18,6 +18,7 @@ Started: 2026-11-28
 | 8 | 2026-12-05 | [36. Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | Hashing, Matrix | Assigned |
 | 9 | 2026-12-06 | [525. Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | Prefix Sums, Hash Map | Assigned |
 | 10 | 2026-12-07 | [380. Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Medium | Hashing, Arrays, Design | Brute force added (plain list, insert/remove O(n)); O(1) list + dict version pending |
+| 11 | 2026-12-08 | [523. Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | Medium | Prefix Sums, Hash Map | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 
