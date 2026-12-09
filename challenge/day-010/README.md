@@ -44,3 +44,53 @@ try it first and then go back to them.
 
 Goal: all three operations in average O(1) time, O(n) space, using a list plus a dict of value -> index.
 Save your solution as `solution.py` in this folder.
+
+## Your solution vs optimal
+
+n = number of values currently in the set.
+
+| | Approach | insert | remove | getRandom | Space |
+|---|---|---|---|---|---|
+| **Your solution** | One plain list; `in` to check membership, `list.remove` to delete | **O(n)** | **O(n)** | O(1) | O(n) |
+| **Optimal** | List of values + dict of value -> index; delete by swapping with the last item | **O(1)** avg | **O(1)** avg | O(1) | O(n) |
+
+Your version gives the right answers, and `random.choice` on a list is the correct way
+to get O(1) `getRandom`. But `val in self.vals` and `self.vals.remove(val)` both scan
+the list, so the problem's title requirement isn't met. With up to 2·10⁵ calls it may
+**Time Limit Exceeded** (20,000 inserts + 20,000 removes took ~0.9 s locally, and it
+grows quadratically).
+
+### Optimal solution (Python)
+```python
+import random
+
+class RandomizedSet(object):
+
+    def __init__(self):
+        self.vals = []      # the values, so random.choice is O(1)
+        self.pos = {}       # value -> its index in self.vals, so lookup is O(1)
+
+    def insert(self, val):
+        if val in self.pos:
+            return False
+        self.pos[val] = len(self.vals)
+        self.vals.append(val)
+        return True
+
+    def remove(self, val):
+        if val not in self.pos:
+            return False
+        i = self.pos[val]
+        last = self.vals[-1]
+        self.vals[i] = last          # move the last value into the hole
+        self.pos[last] = i
+        self.vals.pop()              # O(1): removes from the end
+        del self.pos[val]            # do this AFTER updating pos[last] (works when val is last)
+        return True
+
+    def getRandom(self):
+        return random.choice(self.vals)
+```
+
+**Takeaway:** a list gives O(1) random access, a dict gives O(1) lookup. Removing from
+the middle of a list is slow, so swap the item to the end and `pop()` instead.

@@ -15,10 +15,11 @@ Started: 2026-11-28
 | 5 | 2026-12-02 | [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Arrays, Prefix/Suffix Products | Solved (slice + multiply for each i, O(n²), likely TLE on large input); optimal prefix/suffix O(n), O(1) extra |
 | 6 | 2026-12-03 | [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Prefix Sums, Hash Map | Solved (brute force running sum, O(n²), likely TLE on large input); optimal prefix sum + dict O(n) |
 | 7 | 2026-12-04 | [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Hash Set | In progress (sort-based draft committed, not yet passing) |
-| 8 | 2026-12-05 | [36. Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | Hashing, Matrix | Assigned |
-| 9 | 2026-12-06 | [525. Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | Prefix Sums, Hash Map | Assigned |
-| 10 | 2026-12-07 | [380. Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Medium | Hashing, Arrays, Design | Brute force added (plain list, insert/remove O(n)); O(1) list + dict version pending |
-| 11 | 2026-12-08 | [523. Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | Medium | Prefix Sums, Hash Map | Assigned |
+| 8 | 2026-12-05 | [36. Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | Hashing, Matrix | Solved (3 passes with sets: rows, cols, boxes); optimal one pass, same O(1) on a fixed 9x9 |
+| 9 | 2026-12-06 | [525. Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | Prefix Sums, Hash Map | Solved (brute force running balance, O(n²), likely TLE); optimal first-index dict O(n) |
+| 10 | 2026-12-07 | [380. Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Medium | Hashing, Arrays, Design | Solved (plain list, insert/remove O(n), may TLE); optimal list + dict with swap-and-pop, O(1) |
+| 11 | 2026-12-08 | [523. Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | Medium | Prefix Sums, Hash Map | Solved (brute force running total, O(n²), likely TLE); optimal remainder dict O(n) |
+| 12 | 2026-12-09 | [454. 4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Hashing, Two Sum pattern | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 

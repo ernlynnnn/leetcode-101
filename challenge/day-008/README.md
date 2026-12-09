@@ -46,3 +46,45 @@ too if you can.
 
 Goal: check every filled cell once, using sets (or a dict of sets) for rows, columns and boxes.
 Save your solution as `solution.py` in this folder.
+
+## Your solution vs optimal
+
+The board is always 9x9, so technically everything is O(1). Counted per cell (81 cells):
+
+| | Approach | Time | Space |
+|---|---|---|---|
+| **Your solution** | Three separate passes: rows, then columns, then the nine 3x3 boxes, each with a fresh `seen` set | **O(81·3)**: each cell is visited 3 times | **O(9)**: one set at a time |
+| **Optimal** | One pass over the cells, checking the row, column and box sets together | **O(81)**: each cell visited once | O(81·3) worst case, 27 sets |
+
+Your solution is correct and passes. It is a perfectly good interview answer: the
+three loops are easy to read and the `box_r`/`box_c` stepping by 3 is clean. The
+one-pass version doesn't change the Big-O here. It's worth knowing because the
+`(r // 3, c // 3)` box index comes up again in grid problems.
+
+### Optimal solution (Python)
+```python
+from collections import defaultdict
+
+class Solution(object):
+    def isValidSudoku(self, board):
+        rows = defaultdict(set)
+        cols = defaultdict(set)
+        boxes = defaultdict(set)    # key: (r // 3, c // 3)
+
+        for r in range(9):
+            for c in range(9):
+                d = board[r][c]
+                if d == ".":
+                    continue
+                box = (r // 3, c // 3)
+                if d in rows[r] or d in cols[c] or d in boxes[box]:
+                    return False
+                rows[r].add(d)
+                cols[c].add(d)
+                boxes[box].add(d)
+
+        return True
+```
+
+**Takeaway:** when you need "no duplicates within each group", give every group its
+own set and compute a key that tells you which group a cell is in.

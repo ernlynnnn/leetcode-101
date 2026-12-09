@@ -36,3 +36,55 @@ Watch out: subarrays of length 1 don't count, and `[0, 0]` is good for any `k`.
 
 Goal: O(n) time, O(min(n, k)) space, one pass with a running remainder and a dict of first positions.
 Save your solution as `solution.py` in this folder.
+
+## Your solution vs optimal
+
+n = length of `nums`.
+
+| | Approach | Time | Space |
+|---|---|---|---|
+| **Your solution** | For every start `i`, walk `j` from `i + 1` with a running total and check `total % k == 0` | **O(n²)** | **O(1)** |
+| **Optimal** | One pass with a running remainder `% k` and a dict of the first index where each remainder appeared | **O(n)** | O(min(n, k)) |
+
+Your brute force is correct. It matches the optimal answer on 3,000 random tests,
+including zeros. Starting `j` at `i + 1` handles the "length at least 2" rule neatly.
+
+The problem is speed. n can be 10⁵. Locally n = 2·10⁴ with no good subarray took
+~17 s against ~0.015 s for the optimal at n = 10⁵, so expect **Time Limit Exceeded**.
+
+### Optimal solution (Python)
+```python
+class Solution(object):
+    def checkSubarraySum(self, nums, k):
+        first = {0: -1}     # remainder -> first index seen; -1 covers subarrays starting at 0
+        rem = 0
+
+        for j, x in enumerate(nums):
+            rem = (rem + x) % k
+            if rem in first:
+                if j - first[rem] >= 2:     # length check
+                    return True
+            else:
+                first[rem] = j              # store only the FIRST index
+
+        return False
+```
+
+**Why it works.** If the running sum has the same remainder mod `k` at index `i` and at
+index `j`, then the numbers between them add up to a multiple of `k`. Keeping the first
+index makes the gap as long as possible, so the length-2 check is fair.
+
+Trace with `nums = [23, 2, 4, 6, 7], k = 6`:
+
+| j | x | rem | first after | result |
+|---|---|---|---|---|
+| — | — | 0 | `{0:-1}` | |
+| 0 | 23 | 5 | `{0:-1, 5:0}` | |
+| 1 | 2 | 1 | `{…, 1:1}` | |
+| 2 | 4 | 5 | unchanged | 5 seen at 0, length 2 -> **True** (`[2, 4]`) |
+
+**Takeaway:** Days 6, 9 and 11 are one pattern: a running total, a dict of earlier
+totals, and a lookup. What changes is what you store (count vs first index) and what
+you compare (`running - k`, the balance itself, or `running % k`). Three days in a row
+ended in O(n²) brute force, so before moving on, try re-writing one of them in O(n)
+without looking.
