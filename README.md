@@ -20,6 +20,7 @@ Started: 2026-11-28
 | 10 | 2026-12-07 | [380. Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Medium | Hashing, Arrays, Design | Solved (plain list, insert/remove O(n), may TLE); optimal list + dict with swap-and-pop, O(1) |
 | 11 | 2026-12-08 | [523. Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | Medium | Prefix Sums, Hash Map | Solved (brute force running total, O(n²), likely TLE); optimal remainder dict O(n) |
 | 12 | 2026-12-09 | [454. 4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Hashing, Two Sum pattern | Assigned |
+| 13 | 2026-12-10 | [554. Brick Wall](https://leetcode.com/problems/brick-wall/) | Medium | Hashing, Prefix Sums | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 
