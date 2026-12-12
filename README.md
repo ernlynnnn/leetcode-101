@@ -22,11 +22,12 @@ Started: 2026-11-28
 | 12 | 2026-12-09 | [454. 4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Hashing, Two Sum pattern | Assigned |
 | 13 | 2026-12-10 | [554. Brick Wall](https://leetcode.com/problems/brick-wall/) | Medium | Hashing, Prefix Sums | Assigned |
 | 14 | 2026-12-11 | [442. Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | Medium | Arrays, Index as Hash | Assigned |
+| 15 | 2026-12-12 | [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Two Pointers | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 
-- Days 3-15: Arrays & hashing, prefix sums (Medium) - e.g. Group Anagrams, Top K Frequent Elements, Product of Array Except Self, Longest Consecutive Sequence, Subarray Sum Equals K
-- Days 16-30: Two pointers, sliding window, stack (Medium)
+- Days 3-14: Arrays & hashing, prefix sums (Medium) - e.g. Group Anagrams, Top K Frequent Elements, Product of Array Except Self, Longest Consecutive Sequence, Subarray Sum Equals K
+- Days 15-30: Two pointers, sliding window, stack (Medium)
 - Days 31-45: Binary search, linked lists (Medium)
 - Days 46-65: Trees, BFS/DFS, recursion (Medium)
 - Days 66-80: Heaps, backtracking, graphs (Medium, occasional easier Hard)
