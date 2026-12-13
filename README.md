@@ -23,6 +23,7 @@ Started: 2026-11-28
 | 13 | 2026-12-10 | [554. Brick Wall](https://leetcode.com/problems/brick-wall/) | Medium | Hashing, Prefix Sums | Assigned |
 | 14 | 2026-12-11 | [442. Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | Medium | Arrays, Index as Hash | Assigned |
 | 15 | 2026-12-12 | [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Two Pointers | Assigned |
+| 16 | 2026-12-13 | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two Pointers, Greedy | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 
