@@ -26,7 +26,7 @@ Started: 2026-11-28
 | 16 | 2026-12-13 | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two Pointers, Greedy | Assigned |
 | 17 | 2026-12-14 | [15. 3Sum](https://leetcode.com/problems/3sum/) | Medium | Two Pointers, Sorting | Assigned |
 | 18 | 2026-12-15 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding Window, Hash Set | Assigned |
-| 19 | 2026-12-16 | [567. Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | Sliding Window (fixed size), Counting | Assigned |
+| 19 | 2026-12-16 | [567. Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | Sliding Window (fixed size), Counting | Solved (sort each window, O(n·m log m)); optimal 26-count sliding window O(n) |
 
 ## Roadmap (rough, adapts to progress)
 

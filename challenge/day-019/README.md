@@ -34,3 +34,44 @@ Edge case: if `len(s1) > len(s2)`, the answer is `False` immediately.
 
 Goal: O(n) time (n = `len(s2)`), O(1) extra space (26 counters).
 Save your solution as `solution.py` in this folder.
+
+## Your solution vs optimal
+
+**Your solution** (`solution.py`): slide a window of size `len(s1)` across `s2` one step at
+a time, sort each window and compare it with `sorted(s1)` (sorted once, before the loop).
+
+- Time: **O(n · m log m)**, where n = `len(s2)` and m = `len(s1)`. There are about n windows and sorting each one costs O(m log m). Passes, but slows down when `s1` is long.
+- Space: **O(m)** for the sorted copy of each window.
+
+**Optimal: fixed-size sliding window with letter counts.** Keep 26 counters for the current
+window. When the window slides, only two letters change: add the one that enters and remove
+the one that leaves.
+
+```python
+class Solution(object):
+    def checkInclusion(self, s1, s2):
+        m = len(s1)
+        if m > len(s2):
+            return False
+
+        need = [0] * 26
+        have = [0] * 26
+        for ch in s1:
+            need[ord(ch) - ord('a')] += 1
+        for ch in s2[:m]:
+            have[ord(ch) - ord('a')] += 1
+        if have == need:
+            return True
+
+        for i in range(m, len(s2)):
+            have[ord(s2[i]) - ord('a')] += 1        # letter entering on the right
+            have[ord(s2[i - m]) - ord('a')] -= 1    # letter leaving on the left
+            if have == need:
+                return True
+        return False
+```
+
+- Time: **O(n)**. Each slide is O(1) work, plus a 26-item list compare (constant).
+- Space: **O(1)**, just two lists of 26 counters.
+
+Main lesson: don't rebuild each window from scratch. Update it with what enters and what leaves.
