@@ -5,11 +5,26 @@ class Solution(object):
         :type s2: str
         :rtype: bool
         """
-        s1_len = len(s1)    # 2 
-        target = sorted(s1)
+        m = len(s1)
 
-        for i in range(len(s2)-s1_len+1): 
-            window = s2[i : i + s1_len]
-            if sorted(window) == target: 
+        if m > len(s2): 
+            return False 
+
+        need = [0] * 26 
+        have = [0] * 26 
+
+        for ch in s1: 
+            # turns a letter into a list pos 
+            need[ord(ch) - ord('a')] += 1 
+        
+        for ch in s2[:m]: 
+            have[ord(ch) - ord('a')] += 1
+        if have == need: 
+            return True 
+        
+        for i in range(m, len(s2)): 
+            have[ord(s2[i])- ord('a')] += 1 
+            have[ord(s2[i-m]) - ord('a')] -= 1
+            if have == need: 
                 return True 
         return False

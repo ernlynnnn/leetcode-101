@@ -37,8 +37,8 @@ Save your solution as `solution.py` in this folder.
 
 ## Your solution vs optimal
 
-**Your solution** (`solution.py`): slide a window of size `len(s1)` across `s2` one step at
-a time, sort each window and compare it with `sorted(s1)` (sorted once, before the loop).
+**Your first solution** (`solution_sorting.py`): slide a window of size `len(s1)` across `s2`
+one step at a time, sort each window and compare it with `sorted(s1)` (sorted once, before the loop).
 
 - Time: **O(n · m log m)**, where n = `len(s2)` and m = `len(s1)`. There are about n windows and sorting each one costs O(m log m). Passes, but slows down when `s1` is long.
 - Space: **O(m)** for the sorted copy of each window.
@@ -75,3 +75,6 @@ class Solution(object):
 - Space: **O(1)**, just two lists of 26 counters.
 
 Main lesson: don't rebuild each window from scratch. Update it with what enters and what leaves.
+
+**Your second solution** (`solution.py`): you rewrote it as the counting sliding window, the
+same approach as the optimal one above. **O(n) time, O(1) space.** You've reached the optimal.
