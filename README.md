@@ -27,6 +27,7 @@ Started: 2026-11-28
 | 17 | 2026-12-14 | [15. 3Sum](https://leetcode.com/problems/3sum/) | Medium | Two Pointers, Sorting | Assigned |
 | 18 | 2026-12-15 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding Window, Hash Set | Assigned |
 | 19 | 2026-12-16 | [567. Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | Sliding Window (fixed size), Counting | Solved optimally (26-count sliding window, O(n)); first version sorted each window, O(n·m log m) |
+| 20 | 2026-12-17 | [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | Sliding Window (variable size), Counting | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 
