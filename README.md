@@ -29,6 +29,7 @@ Started: 2026-11-28
 | 19 | 2026-12-16 | [567. Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | Sliding Window (fixed size), Counting | Solved optimally (26-count sliding window, O(n)); first version sorted each window, O(n·m log m) |
 | 20 | 2026-12-17 | [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | Sliding Window (variable size), Counting | Assigned |
 | 21 | 2026-12-18 | [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack, Design | Assigned |
+| 22 | 2026-12-19 | [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | Stack | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 
