@@ -30,6 +30,7 @@ Started: 2026-11-28
 | 20 | 2026-12-17 | [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | Sliding Window (variable size), Counting | Assigned |
 | 21 | 2026-12-18 | [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Stack, Design | Assigned |
 | 22 | 2026-12-19 | [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | Stack | Assigned |
+| 23 | 2026-12-20 | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Monotonic Stack | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 
