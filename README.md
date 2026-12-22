@@ -32,6 +32,7 @@ Started: 2026-11-28
 | 22 | 2026-12-19 | [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | Stack | Assigned |
 | 23 | 2026-12-20 | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Monotonic Stack | Assigned |
 | 24 | 2026-12-21 | [853. Car Fleet](https://leetcode.com/problems/car-fleet/) | Medium | Sorting, Monotonic Stack | Assigned |
+| 25 | 2026-12-22 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Medium | Stack, Simulation | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 
