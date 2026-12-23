@@ -33,6 +33,7 @@ Started: 2026-11-28
 | 23 | 2026-12-20 | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Monotonic Stack | Assigned |
 | 24 | 2026-12-21 | [853. Car Fleet](https://leetcode.com/problems/car-fleet/) | Medium | Sorting, Monotonic Stack | Assigned |
 | 25 | 2026-12-22 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Medium | Stack, Simulation | Assigned |
+| 26 | 2026-12-23 | [394. Decode String](https://leetcode.com/problems/decode-string/) | Medium | Stack, Strings | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 
