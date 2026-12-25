@@ -35,6 +35,7 @@ Started: 2026-11-28
 | 25 | 2026-12-22 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Medium | Stack, Simulation | Assigned |
 | 26 | 2026-12-23 | [394. Decode String](https://leetcode.com/problems/decode-string/) | Medium | Stack, Strings | Assigned |
 | 27 | 2026-12-24 | [209. Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | Sliding Window (variable size) | Assigned |
+| 28 | 2026-12-25 | [438. Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | Sliding Window (fixed size), Counting | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 
