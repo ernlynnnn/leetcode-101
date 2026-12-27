@@ -37,6 +37,7 @@ Started: 2026-11-28
 | 27 | 2026-12-24 | [209. Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | Sliding Window (variable size) | Assigned |
 | 28 | 2026-12-25 | [438. Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | Sliding Window (fixed size), Counting | Assigned |
 | 29 | 2026-12-26 | [1004. Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | Sliding Window (variable size) | Assigned |
+| 30 | 2026-12-27 | [713. Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Medium | Sliding Window (variable size), Counting | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 
