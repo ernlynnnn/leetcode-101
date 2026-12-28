@@ -38,6 +38,7 @@ Started: 2026-11-28
 | 28 | 2026-12-25 | [438. Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | Sliding Window (fixed size), Counting | Assigned |
 | 29 | 2026-12-26 | [1004. Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | Sliding Window (variable size) | Assigned |
 | 30 | 2026-12-27 | [713. Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Medium | Sliding Window (variable size), Counting | Assigned |
+| 31 | 2026-12-28 | [74. Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | Binary Search, Matrix | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 
