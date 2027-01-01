@@ -42,6 +42,7 @@ Started: 2026-11-28
 | 32 | 2026-12-29 | [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | Binary Search | Assigned |
 | 33 | 2026-12-30 | [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Binary Search | Assigned |
 | 34 | 2026-12-31 | [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium | Binary Search on the Answer | Assigned |
+| 35 | 2027-01-01 | [34. Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | Binary Search (boundaries) | Assigned |
 
 ## Roadmap (rough, adapts to progress)
 
